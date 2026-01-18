@@ -15,7 +15,7 @@ class MainActivity : AppCompatActivity() {
         super.onCreate(savedInstanceState)
          setContentView(R.layout.activity_main)
         val uri=Uri.parse("android.resource://$packageName/${R.raw.video}")
-
+       println("ok")
         val play=findViewById<Button>(R.id.play)
         val pause=findViewById<Button>(R.id.pause)
         val replay=findViewById<Button>(R.id.replay)
